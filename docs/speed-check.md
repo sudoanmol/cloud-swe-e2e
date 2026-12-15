@@ -44,3 +44,5 @@ export function quicksort<T>(
   return arr;
 }
 ```
+
+Checked from the iOS app.
